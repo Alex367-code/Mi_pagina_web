@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>SPA Center - Beauty & Spa HTML Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="container-fluid bg-light d-none d-lg-block">
+        <div class="row py-2 px-lg-5">
+            <div class="col-lg-6 text-left mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center">
+                    <small><i class="fa fa-phone-alt mr-2"></i>Tel: 7161445555 </small>
+                    <small class="px-3">|</small>
+                    <small><i class="fa fa-envelope mr-2"></i>uesaalquisiras@umb.com</small>
+                </div>
+            </div>
+            <div class="col-lg-6 text-right">
+                <div class="d-inline-flex align-items-center">
+                    <a class="text-primary px-2" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="text-primary px-2" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="text-primary px-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    <a class="text-primary px-2" href=""><i class="fab fa-instagram"></i></a>
+                    <a class="text-primary pl-2" href=""><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg bg-white navbar-light py-3 py-lg-0 px-lg-5">
+            <a href="index.html" class="navbar-brand ml-lg-3">
+                <h1 class="m-0 text-primary"><span class="text-dark">Hackathon</span> UMB</h1>
+            </a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between px-lg-3" id="navbarCollapse">
+                <div class="navbar-nav m-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Participa</a>
+                    <a href="service.html" class="nav-item nav-link">Retos</a>
+                    <a href="price.html" class="nav-item nav-link">Jurado</a>
+                    <a href="contact.html" class="nav-item nav-link active">Contacto</a>
+                </div>
+                <a href="" class="btn btn-primary d-none d-lg-block">Book Now</a>
+            </div>
+        </nav>
+    </div>
+
+   
+
+    <!-- MAIN CONTENT REPLACED BY ONLY CONTACT DATA -->
+    <div class="container-fluid py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+					 
+					<h2 class="mb-4" style="color: white;">Datos de Contacto</h2>
+					<p>Si deseas más información sobre el Hackathon UMB, puedes contactarnos directamente. Estamos ubicados en la comunidad de Agua Fría, dentro del municipio de Almoloya de Alquisiras.</p>
+                    <p><i class="fa fa-map-marker-alt mr-2"></i>Agua Fría, Almoloya de Alquisiras, Estado de México.<br><strong>Referencia:</strong> Paraje La Chimenea, Agua Fría.</p>
+                    <p><i class="fa fa-phone-alt mr-2"></i>7161445555</p>
+                    <p><i class="fa fa-envelope mr-2"></i>uesaalquisiras@umb.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   
+    <a href="#" class="btn btn-lg btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script src="js/main.js"></script>
+	<script>
+  const snowflakes = [];
+
+  function createSnowflake() {
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.textContent = "❄";
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.animationDuration = 5 + Math.random() * 5 + "s";
+    snowflake.style.opacity = Math.random();
+    snowflake.style.fontSize = 10 + Math.random() * 20 + "px";
+    document.body.appendChild(snowflake);
+    snowflakes.push(snowflake);
+
+    setTimeout(() => {
+      snowflake.remove();
+      snowflakes.shift();
+    }, 10000);
+  }
+
+  setInterval(createSnowflake, 200);
+</script>
+
+<style>
+  .snowflake {
+    position: fixed;
+    top: -50px;
+    color: white;
+    pointer-events: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+  }
+
+  @keyframes fall {
+    to {
+      transform: translateY(100vh);
+    }
+  }
+
+  body {
+    background: linear-gradient(to bottom, #001f3f, #0074D9);
+    overflow-x: hidden;
+  }
+</style>
+	<script>
+  const snowflakes = [];
+
+  function createSnowflake() {
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.textContent = "❄";
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.animationDuration = 5 + Math.random() * 5 + "s";
+    snowflake.style.opacity = Math.random();
+    snowflake.style.fontSize = 10 + Math.random() * 20 + "px";
+    document.body.appendChild(snowflake);
+    snowflakes.push(snowflake);
+
+    setTimeout(() => {
+      snowflake.remove();
+      snowflakes.shift();
+    }, 10000);
+  }
+
+  setInterval(createSnowflake, 200);
+</script>
+
+<style>
+  .snowflake {
+    position: fixed;
+    top: -50px;
+    color: white;
+    pointer-events: none;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+  }
+
+  @keyframes fall {
+    to {
+      transform: translateY(100vh);
+    }
+  }
+
+  body {
+    background: linear-gradient(to bottom, #001f3f, #0074D9);
+    overflow-x: hidden;
+  }
+</style>
+</body>
+
+</html>

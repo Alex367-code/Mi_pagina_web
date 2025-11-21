@@ -1,0 +1,21 @@
+body {
+  background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+.estrellas {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: transparent url('https://i.imgur.com/5xkF5vK.png') repeat;
+  animation: moverEstrellas 100s linear infinite;
+  z-index: -1;
+}
+
+@keyframes moverEstrellas {
+  from { background-position: 0 0; }
+  to { background-position: -10000px 5000px; }
+}
